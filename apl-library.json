@@ -1,20 +1,20 @@
 {
-  "name": "valohai_llm",
-  "package": "valohai-llm",
-  "version": "1.0.0",
-  "title": "مكتبة valohai_llm — مكتبة valohai_llm للغة APL للغة APL",
-  "description": "مكتبة valohai_llm للغة APL. كلمات عربية للغة APL تلف حزمة valohai_llm.",
-  "entry": "valohai_llm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "valohai-llm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "valohai_llm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-valohai_llm"
+ "name": "valohai_llm",
+ "package": "valohai-llm",
+ "version": "1.0.0",
+ "title": "مكتبة valohai_llm للغة APL",
+ "description": "مكتبة valohai_llm للغة APL. كلمات عربية للغة APL تلف حزمة valohai_llm.",
+ "entry": "valohai_llm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "valohai-llm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "valohai_llm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-valohai_llm"
 }
